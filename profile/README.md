@@ -1,6 +1,6 @@
 # Kaizen AI Systems
 
-Open-source SDKs, MCP server, and copy-paste starter apps for **Kaizen AI Systems** (MIT License):
+Open-source SDKs, CLI, MCP server, and copy-paste starter apps for **Kaizen AI Systems** (MIT License):
 
 - **Kai:** Let customers or AI assistants ask questions about a PostgreSQL or MySQL database in plain English — with strict per-tenant row isolation and zero made-up answers.
 - **Enzan:** Compare live cloud GPU prices (H100/A100) and audit your LLM spend and routing savings.
@@ -10,13 +10,14 @@ Open-source SDKs, MCP server, and copy-paste starter apps for **Kaizen AI System
 
 ---
 
-## Official SDKs & MCP Server
+## Official SDKs, CLI & MCP Server
 
 | Repo | What it does | Install |
 | --- | --- | --- |
 | [**sdk-typescript**](https://github.com/kaizen-ai-systems/sdk-typescript) | Official TypeScript / Node.js client for Kai, Enzan, and Sōzō | `npm install @kaizen-ai-systems/sdk` |
 | [**sdk-python**](https://github.com/kaizen-ai-systems/sdk-python) | Official Python client (sync + async) for Kai, Enzan, and Sōzō | `pip install kaizen-ai-sdk` |
 | [**sdk-go**](https://github.com/kaizen-ai-systems/sdk-go) | Official Go client for Kai, Enzan, and Sōzō | `go get github.com/kaizen-ai-systems/sdk-go@latest` |
+| [**kai-cli**](https://github.com/kaizen-ai-systems/kai-cli) | Official Go CLI (`kai`) to query databases, manage confirmed meanings, tenant policies, and tenant tokens from your terminal or CI | `go install github.com/kaizen-ai-systems/kai-cli/cmd/kai@latest` |
 | [**mcp-server**](https://github.com/kaizen-ai-systems/mcp-server) | Connect Claude Desktop or Cursor directly to Kaizen (supports tenant-only Postgres mode) | `go install github.com/kaizen-ai-systems/mcp-server@latest` |
 
 ---
